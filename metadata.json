@@ -1,0 +1,6 @@
+{
+  "name": "SnapTask",
+  "description": "نظام متكامل لإدارة مهام الفنيين والمتابعة والمخزن والتقييم والاختبارات",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
